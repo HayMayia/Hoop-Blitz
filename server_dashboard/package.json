@@ -1,0 +1,13 @@
+{
+  "name": "overdrive-hoop-blitz-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OVERDRIVE: HOOP BLITZ - home telemetry server + live dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,9 @@
+# runtime / dependencies
+server_dashboard/node_modules/
+server_dashboard/data.json
+
+# arduino-cli build output
+build/
+*.hex
+*.bin
+*.elf
