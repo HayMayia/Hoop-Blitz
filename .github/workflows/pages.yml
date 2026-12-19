@@ -3,6 +3,7 @@ name: Deploy site to GitHub Pages
 on:
   push:
     branches:
+      - main
       - arena/65f49f8d-hoop-blitz
   workflow_dispatch:
 
